@@ -1,16 +1,114 @@
-# React + Vite
+# Rainbow School Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive school website developed based on the provided Figma design as part of the UI Developer assignment.
 
-Currently, two official plugins are available:
+The project focuses on clean UI implementation, responsive layouts, reusable React components, and smooth user experience across different screen sizes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
+(https://ephemeral-kitten-2a44ff.netlify.app/)
 
-## React Compiler
+## GitHub Repository
+(https://github.com/prabhakar-nayak/rainbow-school/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* Bootstrap 5
+* CSS3
+* Swiper.js
+* React Icons
+* Google Sheets Integration
+
+---
+
+## Features
+
+* Fully responsive design
+* Pixel-close implementation from Figma
+* Reusable component structure
+* Responsive navigation bar
+* Video carousel section
+* Modern UI sections with proper spacing and alignment
+* Contact form integrated with Google Sheets
+* Optimized for desktop and mobile devices
+
+---
+
+## Folder Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── Navbar/
+│   ├── Herosection/
+│   ├── CampusSection/
+│   ├── Statistics/
+│   ├── LoveSection/
+│   └── Contact/
+│
+├── assets/
+├── App.js
+├── App.css
+├── main.jsx
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone (https://github.com/prabhakar-nayak/rainbow-school/)
+```
+
+Move into the project folder:
+
+```bash
+cd rainbow-school
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Responsive Design
+
+The website is designed to work smoothly across:
+
+* Desktop
+* Tablet
+* Mobile devices
+
+---
+
+## Libraries Used
+
+```bash
+npm install react-bootstrap bootstrap
+npm install swiper
+npm install react-icons
+```
+
+---
+
+## Author
+
+Moodu Prabhakar
+
+* Hyderabad, Telangana
+* Full Stack Developer (MERN)
+
+LinkedIn: https://www.linkedin.com/in/prabhakarmoodu/
+
