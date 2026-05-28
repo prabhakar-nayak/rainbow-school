@@ -1,0 +1,6 @@
+.hero-section-bg{
+    background-image: url("school.png");
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+}

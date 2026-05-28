@@ -1,0 +1,93 @@
+.stats-section {
+  background-color: #244391;
+  padding: 70px 40px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+.stats-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.stats-heading {
+  text-align: center;
+  color: white;
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 60px;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.stats-card {
+  flex: 1;
+  min-width: 180px;
+  text-align: center;
+  position: relative;
+}
+
+/* Vertical Line */
+
+.stats-card::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 10px;
+  height: 50px;
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.stats-card:last-child::after {
+  display: none;
+}
+
+.stats-number {
+  color: #ffcc33;
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.stats-title {
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 992px) {
+  .stats-grid {
+    gap: 40px;
+    justify-content: center;
+  }
+
+  .stats-card::after {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .stats-heading {
+    font-size: 34px;
+  }
+
+  .stats-number {
+    font-size: 38px;
+  }
+
+  .stats-title {
+    font-size: 14px;
+  }
+
+  .stats-section {
+    padding: 50px 20px;
+  }
+}
